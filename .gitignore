@@ -1,0 +1,18 @@
+# JetBrains Rider
+.idea/
+
+# Visual Studio
+.vs/
+
+# Build folders
+**/bin/
+**/obj/
+
+# User-specific files
+*.user
+*.suo
+
+# Firebase
+**/Firebase/*.json
+firebase-adminsdk*.json
+serviceAccount.json

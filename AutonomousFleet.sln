@@ -1,0 +1,99 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{D1324EDF-ED50-4416-86F5-4A56E89731A6}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Services", "Services", "{45DA017D-83D9-41CB-8367-A7A4E4B3BBB0}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Fleet", "Fleet", "{B1208879-C1A6-4D7F-9FAE-A63276802E9F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AutonomousFleet.Services.Fleet.Domain", "src\Services\Fleet\AutonomousFleet.Services.Fleet.Domain\AutonomousFleet.Services.Fleet.Domain.csproj", "{B9F59C80-182B-468B-A947-536B8B0ACE58}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AutonomousFleet.Services.Fleet.Application", "src\Services\Fleet\AutonomousFleet.Services.Fleet.Application\AutonomousFleet.Services.Fleet.Application.csproj", "{FB6F64CD-309C-425C-8426-D476EFAE2D2A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AutonomousFleet.Services.Fleet.Infrastructure", "src\Services\Fleet\AutonomousFleet.Services.Fleet.Infrastructure\AutonomousFleet.Services.Fleet.Infrastructure.csproj", "{83FA8A89-38A8-4747-92DF-BCF3B91A4B6A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AutonomousFleet.Services.Fleet.Persistence", "src\Services\Fleet\AutonomousFleet.Services.Fleet.Persistence\AutonomousFleet.Services.Fleet.Persistence.csproj", "{094B125A-BDB2-4A7F-BDAB-FE120EC597D8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AutonomousFleet.Services.Fleet.API", "src\Services\Fleet\AutonomousFleet.Services.Fleet.API\AutonomousFleet.Services.Fleet.API.csproj", "{920630D7-ED03-4A2F-BA8A-B1751FD730F7}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Order", "Order", "{16399D3F-ACD9-4FC3-A82A-147867169CEC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AutonomousFleet.Services.Order.Domain", "src\Services\Order\AutonomousFleet.Services.Order.Domain\AutonomousFleet.Services.Order.Domain.csproj", "{41603B44-4EA3-45C5-8DDF-4A09E4BA5464}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AutonomousFleet.Services.Order.Application", "src\Services\Order\AutonomousFleet.Services.Order.Application\AutonomousFleet.Services.Order.Application.csproj", "{B7F77995-75CA-496F-B904-C5757B3706B6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AutonomousFleet.Services.Order.Infrastructure", "src\Services\Order\AutonomousFleet.Services.Order.Infrastructure\AutonomousFleet.Services.Order.Infrastructure.csproj", "{6EB73927-1E65-4823-9D35-D2F17B406547}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AutonomousFleet.Services.Order.Persistence", "src\Services\Order\AutonomousFleet.Services.Order.Persistence\AutonomousFleet.Services.Order.Persistence.csproj", "{ED5D0FED-C0F1-491A-AC37-E18EEBC67EF4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AutonomousFleet.Services.Order.API", "src\Services\Order\AutonomousFleet.Services.Order.API\AutonomousFleet.Services.Order.API.csproj", "{BEC63E51-345F-4CB3-A13C-780E70AB4F14}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B9F59C80-182B-468B-A947-536B8B0ACE58}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B9F59C80-182B-468B-A947-536B8B0ACE58}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B9F59C80-182B-468B-A947-536B8B0ACE58}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B9F59C80-182B-468B-A947-536B8B0ACE58}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FB6F64CD-309C-425C-8426-D476EFAE2D2A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FB6F64CD-309C-425C-8426-D476EFAE2D2A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FB6F64CD-309C-425C-8426-D476EFAE2D2A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FB6F64CD-309C-425C-8426-D476EFAE2D2A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{83FA8A89-38A8-4747-92DF-BCF3B91A4B6A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{83FA8A89-38A8-4747-92DF-BCF3B91A4B6A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{83FA8A89-38A8-4747-92DF-BCF3B91A4B6A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{83FA8A89-38A8-4747-92DF-BCF3B91A4B6A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{094B125A-BDB2-4A7F-BDAB-FE120EC597D8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{094B125A-BDB2-4A7F-BDAB-FE120EC597D8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{094B125A-BDB2-4A7F-BDAB-FE120EC597D8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{094B125A-BDB2-4A7F-BDAB-FE120EC597D8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{920630D7-ED03-4A2F-BA8A-B1751FD730F7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{920630D7-ED03-4A2F-BA8A-B1751FD730F7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{920630D7-ED03-4A2F-BA8A-B1751FD730F7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{920630D7-ED03-4A2F-BA8A-B1751FD730F7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{41603B44-4EA3-45C5-8DDF-4A09E4BA5464}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{41603B44-4EA3-45C5-8DDF-4A09E4BA5464}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{41603B44-4EA3-45C5-8DDF-4A09E4BA5464}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{41603B44-4EA3-45C5-8DDF-4A09E4BA5464}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B7F77995-75CA-496F-B904-C5757B3706B6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B7F77995-75CA-496F-B904-C5757B3706B6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B7F77995-75CA-496F-B904-C5757B3706B6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B7F77995-75CA-496F-B904-C5757B3706B6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6EB73927-1E65-4823-9D35-D2F17B406547}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6EB73927-1E65-4823-9D35-D2F17B406547}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6EB73927-1E65-4823-9D35-D2F17B406547}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6EB73927-1E65-4823-9D35-D2F17B406547}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ED5D0FED-C0F1-491A-AC37-E18EEBC67EF4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ED5D0FED-C0F1-491A-AC37-E18EEBC67EF4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ED5D0FED-C0F1-491A-AC37-E18EEBC67EF4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ED5D0FED-C0F1-491A-AC37-E18EEBC67EF4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BEC63E51-345F-4CB3-A13C-780E70AB4F14}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BEC63E51-345F-4CB3-A13C-780E70AB4F14}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BEC63E51-345F-4CB3-A13C-780E70AB4F14}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BEC63E51-345F-4CB3-A13C-780E70AB4F14}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{45DA017D-83D9-41CB-8367-A7A4E4B3BBB0} = {D1324EDF-ED50-4416-86F5-4A56E89731A6}
+		{B1208879-C1A6-4D7F-9FAE-A63276802E9F} = {45DA017D-83D9-41CB-8367-A7A4E4B3BBB0}
+		{B9F59C80-182B-468B-A947-536B8B0ACE58} = {B1208879-C1A6-4D7F-9FAE-A63276802E9F}
+		{FB6F64CD-309C-425C-8426-D476EFAE2D2A} = {B1208879-C1A6-4D7F-9FAE-A63276802E9F}
+		{83FA8A89-38A8-4747-92DF-BCF3B91A4B6A} = {B1208879-C1A6-4D7F-9FAE-A63276802E9F}
+		{094B125A-BDB2-4A7F-BDAB-FE120EC597D8} = {B1208879-C1A6-4D7F-9FAE-A63276802E9F}
+		{920630D7-ED03-4A2F-BA8A-B1751FD730F7} = {B1208879-C1A6-4D7F-9FAE-A63276802E9F}
+		{16399D3F-ACD9-4FC3-A82A-147867169CEC} = {45DA017D-83D9-41CB-8367-A7A4E4B3BBB0}
+		{41603B44-4EA3-45C5-8DDF-4A09E4BA5464} = {16399D3F-ACD9-4FC3-A82A-147867169CEC}
+		{B7F77995-75CA-496F-B904-C5757B3706B6} = {16399D3F-ACD9-4FC3-A82A-147867169CEC}
+		{6EB73927-1E65-4823-9D35-D2F17B406547} = {16399D3F-ACD9-4FC3-A82A-147867169CEC}
+		{ED5D0FED-C0F1-491A-AC37-E18EEBC67EF4} = {16399D3F-ACD9-4FC3-A82A-147867169CEC}
+		{BEC63E51-345F-4CB3-A13C-780E70AB4F14} = {16399D3F-ACD9-4FC3-A82A-147867169CEC}
+	EndGlobalSection
+EndGlobal

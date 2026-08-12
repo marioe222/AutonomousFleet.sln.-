@@ -1,0 +1,51 @@
+services:
+
+  postgres:
+    image: postgres:16
+    container_name: autonomous-fleet-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: fleet_admin
+      POSTGRES_PASSWORD: fleet_password
+      POSTGRES_DB: autonomous_fleet
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - autonomous-fleet-network
+
+  redis:
+    image: redis:7
+    container_name: autonomous-fleet-redis
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    networks:
+      - autonomous-fleet-network
+
+  rabbitmq:
+    image: rabbitmq:3-management
+    container_name: autonomous-fleet-rabbitmq
+    restart: unless-stopped
+    environment:
+      RABBITMQ_DEFAULT_USER: fleet_admin
+      RABBITMQ_DEFAULT_PASS: fleet_password
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+    volumes:
+      - rabbitmq_data:/var/lib/rabbitmq
+    networks:
+      - autonomous-fleet-network
+
+networks:
+  autonomous-fleet-network:
+    driver: bridge
+
+volumes:
+  postgres_data:
+  redis_data:
+  rabbitmq_data:
